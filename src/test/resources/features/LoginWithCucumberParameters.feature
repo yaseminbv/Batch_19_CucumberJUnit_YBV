@@ -9,7 +9,7 @@ Feature: Login Tests with Cucumber Parameters
     When The user logins with "yaseminbaran_@gmail.com" and "Qwertz0987654321"
     Then The user should be able to see "Jasmin" on dashboard page
 
-
+@paralel
   Scenario: Login as Rosa - Cucumber Parameters
   #  Given The user is on the login page
     When The user logins with "rosa@test.com" and "Test123456"
@@ -21,7 +21,7 @@ Feature: Login Tests with Cucumber Parameters
     When The user logins with "leeroyjenkins@email.com" and "1234.Asdf"
     * The user should be able to see "Leeroy" on dashboard page
 
-
+@paralel
   Scenario: Login as mike - Cucumber Parameters
   #  Given The user is on the login page
     When The user logins with "mike@gmail.com" and "mike1234"
@@ -34,7 +34,7 @@ Feature: Login Tests with Cucumber Parameters
     When The user logins with "Ramanzi@test.com" and "Test123456"
     * The user should be able to see "Mansimmo" on dashboard page
 
-
+@paralel
   Scenario: Login with credentials list mike
     When The user login and verify with following credentials
       | mike@gmail.com |

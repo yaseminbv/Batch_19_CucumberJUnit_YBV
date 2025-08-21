@@ -1,6 +1,6 @@
 @regression
 Feature: Dashboard Tests
-
+@smoke @paralel
   Scenario: Developers Page Test
     Given The user is on the login page
     When The user enters Jasmin's credentials
